@@ -15,6 +15,6 @@ print("Degree =",degree)
 print("Skills =",skills)
 print("Experience =",experience)
 
-print("Expected Annual Salary =",expected_annual_salary)
-print("Expected Monthly Salary =",expected_monthly_salary)
+print(f"Expected Annual Salary : ₹{expected_annual_salary:.2f}")
+print(f"Expected Monthly Salary : ₹{expected_monthly_salary:.2f}")
 print("================================")

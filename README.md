@@ -1,4 +1,4 @@
-# AI Candidate Registration System
+# Candidate Registration System
 
 A Python-based candidate registration application designed to collect, process, and display essential candidate information through a simple command-line interface.
 
